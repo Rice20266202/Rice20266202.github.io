@@ -3,72 +3,83 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Meridian — Revenue Intelligence for SaaS</title>
+  <meta name="description" content="Rice20266202's personal webpage: learning interests and notes on networks, Python and distributed computing.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Rice20266202 — Personal Webpage</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script src="main.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261105">
+  <script src="main.js?v=20261105" defer></script>
 </head>
 <body>
-  <main class="page">
-    <div class="bg" aria-hidden="true">
-      <video class="bg-video" autoplay muted loop playsinline>
-        <source src="https://motionsites.org/assets/prompt-media/9e7dc86e135cf2473a04.mp4" type="video/mp4">
-      </video>
-    </div>
-    <header class="nav">
-      <nav class="nav__links" aria-label="Primary">
-        <a href="#">Platform</a>
-        <a href="#">Solutions</a>
-        <a href="#">Company</a>
-        <a href="#">Pricing</a>
-      </nav>
-      <a class="logo" href="#" aria-label="Meridian">
-        <svg viewBox="0 0 42 34" aria-hidden="true">
-          <polygon points="12,0 30,0 33.2,3.2 15.2,3.2" />
-          <polygon points="14.6,5.6 32.6,5.6 35.8,8.8 17.8,8.8" />
-          <polygon points="17.2,11.2 35.2,11.2 38.4,14.4 20.4,14.4" />
-          <polygon points="3.2,16.8 21.2,16.8 24.4,20 6.4,20" />
-          <polygon points="5.8,22.4 23.8,22.4 27,25.6 9,25.6" />
-          <polygon points="8.4,28 26.4,28 29.6,31.2 11.6,31.2" />
-        </svg>
-      </a>
-      <a class="btn btn--nav" href="#">
-        <span class="btn__label">Book Demo</span>
-        <span class="btn__icon"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h10.2M10.4 5.6 15.2 10l-4.8 4.4" /></svg></span>
-      </a>
-      <button class="nav__burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
-        <span></span><span></span><span></span>
-      </button>
-    </header>
-    <div class="mobile-menu" id="mobile-menu" hidden>
-      <nav class="mobile-menu__links" aria-label="Mobile primary">
-        <a href="#">Platform</a>
-        <a href="#">Solutions</a>
-        <a href="#">Company</a>
-        <a href="#">Pricing</a>
-      </nav>
-      <a class="btn btn--nav" href="#">
-        <span class="btn__label">Book Demo</span>
-        <span class="btn__icon"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h10.2M10.4 5.6 15.2 10l-4.8 4.4" /></svg></span>
-      </a>
-    </div>
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="badge wipe" style="--d: 0.18s"><span class="badge__square" aria-hidden="true"></span>Revenue Intelligence for SaaS</div>
-      <h1 class="headline" id="hero-title">
-        <span class="headline__mask"><span class="headline__rise" style="--d: 0.26s">Every revenue decision</span></span>
-        <span class="headline__mask"><span class="headline__rise headline__line" style="--d: 0.4s"><span class="headline__muted">starts with a</span> <span class="headline__accent" data-text="better question.">better question.</span></span></span>
-      </h1>
-      <div class="actions">
-        <a class="btn btn--light wipe" href="#" style="--d: 0.56s">
-          <span class="btn__label">Book Demo</span>
-          <span class="btn__icon"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h10.2M10.4 5.6 15.2 10l-4.8 4.4" /></svg></span>
-        </a>
-        <a class="btn btn--ghost wipe" href="#" style="--d: 0.66s"><span class="btn__label">See Meridian in Action</span></a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <main id="main" tabindex="-1">
+    <section class="home" id="home" aria-labelledby="hero-title">
+      <div class="bg" aria-hidden="true">
+        <video class="bg-video" autoplay muted loop playsinline>
+          <source src="https://motionsites.org/assets/prompt-media/9e7dc86e135cf2473a04.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="home__inner">
+        <header class="nav">
+          <nav class="nav__links" aria-label="Main navigation">
+            <a href="#about">About</a>
+            <a href="#interests">Interests</a>
+            <a href="#notes">Notes</a>
+          </nav>
+          <a class="logo" href="#home" aria-label="Rice20266202 home" translate="no">rice<span>.</span></a>
+          <a class="btn btn--nav" href="https://github.com/Rice20266202" target="_blank" rel="noopener noreferrer">
+            <span>GitHub</span><span class="sr-only"> (opens in a new tab)</span>
+            <span class="btn__icon"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h10.2M10.4 5.6 15.2 10l-4.8 4.4" /></svg></span>
+          </a>
+          <button class="nav__burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" hidden><span></span><span></span><span></span></button>
+        </header>
+        <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" hidden>
+          <a href="#about">About</a>
+          <a href="#interests">Interests</a>
+          <a href="#notes">Notes</a>
+          <a href="#github">GitHub links</a>
+        </nav>
+        <div class="hero">
+          <p class="badge wipe" style="--d: 0.12s"><span class="badge__square" aria-hidden="true"></span><span><span translate="no">Rice20266202</span>'s personal webpage</span></p>
+          <h1 class="headline" id="hero-title"><span class="headline__mask"><span class="headline__rise" style="--d: 0.22s">Networks, Python,</span></span><span class="headline__mask"><span class="headline__rise" style="--d: 0.36s">and what I’m learning.</span></span></h1>
+          <div class="actions">
+            <a class="btn btn--light wipe" href="#about" style="--d: 0.48s"><span>Read my introduction</span><span class="btn__icon"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h10.2M10.4 5.6 15.2 10l-4.8 4.4" /></svg></span></a>
+            <a class="btn btn--ghost wipe" href="#notes" style="--d: 0.58s"><span>Read my learning notes</span></a>
+          </div>
+        </div>
+        <div class="home__bottom">
+          <p class="lede">I’m <strong translate="no">Rice20266202</strong>, studying networking and distributed computing in CSI205TC. Here are the concepts and questions on my learning path.</p>
+          <button class="video-toggle" type="button" aria-pressed="false" hidden>Pause background</button>
+        </div>
       </div>
     </section>
-    <div class="lede"><p class="lede__rise" style="--d: 0.78s">Meridian continuously analyzes product usage, customer behavior and commercial data to identify expansion opportunities, predict revenue risk, and recommend the highest-impact actions for your team.</p></div>
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="section-heading"><p class="section-label">About</p><h2 id="about-title">From concepts<br>to working examples.</h2></div>
+      <div class="section-copy"><p class="large-copy">I'm learning to connect the concepts in class with things I can build and test.</p><p>My current learning focuses on networking and distributed computing in CSI205TC. I use this personal webpage to introduce my interests and practise turning a small idea into a working website.</p><p>This course connects network communication with practical programming and data processing. The notes below explain a few ideas in everyday language.</p><ul class="tags" aria-label="Current learning topics"><li>Python</li><li>Networks</li><li>Learning by doing</li></ul></div>
+    </section>
+    <section class="section interests" id="interests" aria-labelledby="interests-title">
+      <div class="section-heading"><p class="section-label">Learning interests</p><h2 id="interests-title">What I'm exploring.</h2></div>
+      <div class="interest-list">
+        <article class="interest-row"><h3>How the web works</h3><p>Domains, DNS, HTTPS, and the journey from a browser to a webpage.</p></article>
+        <article class="interest-row"><h3>Building with Python</h3><p>Small programs that make a process visible, understandable, and testable.</p></article>
+        <article class="interest-row"><h3>Thinking in distributed systems</h3><p>How separate computers communicate and work together on shared tasks.</p></article>
+      </div>
+    </section>
+    <section class="section notes" id="notes" aria-labelledby="notes-title">
+      <div class="section-heading"><p class="section-label">Learning notes</p><h2 id="notes-title">A few useful<br>questions.</h2><p>Open a question to read a short explanation.</p></div>
+      <div class="note-list">
+        <details open><summary>What does DNS do?</summary><p>DNS lets a client look up records for a domain name. An address record can tell the client which IP address to contact. A domain may have more than one address.</p></details>
+        <details><summary>Why use HTTPS?</summary><p>HTTPS uses TLS to protect HTTP communication in transit. A browser can check the server certificate, while encryption protects the contents of the exchange.</p></details>
+        <details><summary>What makes a useful experiment?</summary><p>A clear question, a controlled setup, recorded observations, and an explanation that stays within the evidence. Unexpected results are useful observations too.</p></details>
+      </div>
+    </section>
+    <section class="section github" id="github" aria-labelledby="github-title">
+      <div class="section-heading"><p class="section-label">Find me online</p><h2 id="github-title">My GitHub profile.</h2></div>
+      <div class="section-copy"><p>Visit my public profile or read the source for this webpage.</p><div class="github__links"><a class="text-link" href="https://github.com/Rice20266202" target="_blank" rel="noopener noreferrer">Visit GitHub profile<span class="sr-only"> (opens in a new tab)</span><span aria-hidden="true"> ↗</span></a><a class="text-link" href="https://github.com/Rice20266202/Rice20266202.github.io" target="_blank" rel="noopener noreferrer">View website source<span class="sr-only"> (opens in a new tab)</span><span aria-hidden="true"> ↗</span></a></div></div>
+    </section>
   </main>
+  <footer class="site-footer"><span>© <span id="year">2026</span> <span translate="no">Rice20266202</span></span><span>HTML, CSS &amp; JavaScript · GitHub Pages</span><a href="#home">Back to top <span aria-hidden="true">↑</span></a></footer>
 </body>
 </html>
